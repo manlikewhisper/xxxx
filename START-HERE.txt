@@ -1,0 +1,40 @@
+ONYX DROID REMOTE - QUICK START
+================================
+
+Goal: get an APK on your Android phone. No Android tools needed.
+
+1. MAKE A REPO (2 min)
+   - Go to github.com, sign in, click New repository.
+   - Name it anything, set it to Private, click Create.
+   - Click "uploading an existing file".
+   - Unzip this package, then drag EVERYTHING inside the folder into the page.
+     Make sure the hidden ".github" folder goes up too.
+     (If it won't drag, use GitHub Desktop or "git push" instead.)
+   - Click Commit changes.
+
+2. LET IT BUILD (3-5 min)
+   - Open the Actions tab. "Build APK" starts on its own.
+   - Wait for the green check.
+
+3. GRAB THE APK
+   - Click the finished run, scroll to Artifacts,
+     download OnyxDroidRemote-debug-apk (a zip, the .apk is inside).
+   - Send the .apk to your phone, tap it, allow "install unknown apps".
+
+4. CONNECT TO ONYX
+   - In Onyx: Menu > Network > Settings, enable Telnet, pick a port (2323 is fine).
+     Needs Onyx 4.10 or later.
+   - Phone on the same Wi-Fi as the console.
+   - In the app: pick TELNET, enter console IP and port, tap CONNECT.
+   - No console handy? Tap OFFLINE DEMO.
+
+WHAT IT DOES
+   Go / Pause / Release per cuelist, level fader, go to cue,
+   clear programmer, release all, raw command box.
+   No fixture or preset control (that part of the iOS app isn't documented).
+
+HAVE ANDROID STUDIO INSTEAD?
+   Open this folder, let it sync, Build > Build APK(s).
+
+Heads up: this was written without being compiled. If the build fails,
+copy the red error text from the Actions log and send it back.
